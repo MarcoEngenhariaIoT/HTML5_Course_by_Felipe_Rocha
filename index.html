@@ -1,0 +1,123 @@
+<!-- Aula 1 de HTML 5 -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Main page</title>
+  </head>
+  <body>
+    <!-- Cabeçalho -->
+    <h1>
+      Hello World, this is my first code in HTML5 made in Felipe Rocha course
+      from YouTube
+    </h1>
+
+    <nav>
+        <ul>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+
+    <!-- Parágrafo -->
+    <p>I'm a software engeneer's student</p>
+
+    <!-- Tipos de cabeçalhos -->
+    <h1>Cabeçalho 1</h1>
+    <h2>Cabeçalho 2</h2>
+    <h3>Cabeçalho 3</h3>
+    <h4>Cabeçalho 4</h4>
+    <h5>Cabeçalho 5</h5>
+    <h6>Cabeçalho 6</h6>
+
+    <!-- Strong deixa em destaque, negrito -->
+    <p>My name is<p><strong>Marco Aurélio Machado</strong> and i have <em>49 years old</em> </p> </p>
+
+    <!-- Links coloca "a" e pressiona "tab"-->
+    <a href="https://github.com/MarcoEngenhariaIoT" target="__blank">My Github</a>
+    <div class="forDev"></div>
+
+    <!-- Tables -->
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Mail</th>
+                <th>age</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Marco</td>
+                <td>marcoengenhariaiot@gmail.com</td>
+                <td>49</td>
+            </tr>
+            <tr>
+                <td>Ciclano</td>
+                <td>ciclano@gmail.com</td>
+                <td>39</td>
+            </tr>
+            <tr>
+                <td>Fulano</td>
+                <td>fulano@gmail.com</td>
+                <td>26</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+    <hr>
+    <br>
+    
+    <!-- Formulários -->
+    <form action="teste.php" method="postServer.php">
+        <label>Primeiro Nome:</label>
+        <input type="text" placeholder="Entre com seu primeiro nome"/>
+        <br>
+        <label>Segundo Nome:</label>
+        <input type="text" />
+        <br>
+        <label>Email:</label>
+        <input type="email" />
+        <br>
+        <label>Gênero</label>
+        <select>
+            <option value="masculino">Masculino</option>
+            <option value="feminino">Feminino</option>
+        </select>
+        <br>
+        <label>Data nascimento</label>
+        <input type="date" />
+        <br>
+        <label>Senha</label>
+        <input type="password" />
+        <br>
+        <label>Mensagem</label>
+        <textarea name="mensagem"></textarea>
+        <br>
+
+        <input type="submit" value="Enviar" />
+        <br>
+
+        <!-- Botões só funcionam com PHP ou JS, apenas HTML não tem como adicionar funções -->
+        <button>Click Me</button>
+
+        <!-- Imagens -->
+        <img src="https://avatars.githubusercontent.com/u/170987656?v=4" alt="imagem de exemplo">
+        
+        <!-- Frase - blockquote -->
+        <blockquote>
+            
+        </blockquote>
+
+
+
+    </form>
+
+    <footer>
+        <p>&copy; Marco Engenharia IoT 2025</p>
+    </footer>
+
+
+  </body>
+</html>
